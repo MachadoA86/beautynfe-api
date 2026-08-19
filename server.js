@@ -117,7 +117,7 @@ app.post('/api/v1/clientes', (req, res) => {
  *                     example: 1
  *                   nome:
  *                     type: string
- *                     example: Maria Silva
+ *                     example: Maria de Souza Silva
  *                   cpf:
  *                     type: string
  *                     example: "12345678900"
@@ -125,6 +125,7 @@ app.post('/api/v1/clientes', (req, res) => {
  *                     type: string
  *                     example: "51999999999"
  */
+
 app.get('/api/v1/clientes', (req, res) => {
   res.json(clientes);
 });
